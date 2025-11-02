@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventsGuide - Discover Local Events</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-calendar-star me-2"></i>EventsGuide
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="events.html">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <button class="btn language-toggle me-2" id="languageToggle">
+                    العربية
+                </button>
+                <button class="btn btn-outline-primary btn-sm" id="darkModeToggle">
+                    <i class="fas m-auto fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section position-relative section-padding">
+        <div class="container">
+            <div id="heroCarousel">
+                <!-- Hero carousel will be loaded by JavaScript -->
+                <div class="text-center py-5">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p class="mt-2" data-translate-key="loading">Loading...</p>
+                </div>
+            </div>
+            <div style="width: fit-content;" class="team-card m-auto mt-5 shadow rounded d-flex justify-content-center align-items-center gap-5 p-3">
+            <div>
+                <p>mostafa_237224</p>
+            </div>
+            <div>
+                <p>salam_304100</p>
+            </div>
+            <div>
+                <p>anas_309614</p>
+            </div>
+            <div>
+                <p>abdulrahman_296061</p>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Top Events Slider -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title" data-translate-key="featuredEvents">Featured Events</h2>
+                <p class="section-subtitle" data-translate-key="featuredEventsDesc">Discover the most popular events happening this week</p>
+            </div>
+            <div id="eventsCarousel">
+                <!-- Top events carousel will be loaded by JavaScript -->
+                <div class="text-center py-5">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p class="mt-2" data-translate-key="loading">Loading...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title" data-translate-key="exploreCategories">Explore Categories</h2>
+                <p class="section-subtitle" data-translate-key="exploreCategoriesDesc">Find events that match your interests and passions</p>
+            </div>
+            <div class="row text-center" id="categoriesContainer">
+                <!-- Categories will be loaded by JavaScript -->
+                <div class="col-12 text-center py-5">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p class="mt-2" data-translate-key="loading">Loading...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Events -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title" data-translate-key="trendingNow">Trending Now</h2>
+                <p class="section-subtitle" data-translate-key="trendingNowDesc">Don't miss out on these amazing upcoming events</p>
+            </div>
+            <div class="row" id="latestEvents">
+                <!-- Events will be loaded here by JavaScript -->
+                <div class="col-12 text-center py-5">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p class="mt-2" data-translate-key="loading">Loading...</p>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="events.html" class="btn btn-primary btn-lg pulse">
+                    <i class="fas fa-calendar-alt me-2"></i><span data-translate-key="discoverAllEvents">Discover All Events</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-light section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="fas fa-calendar-star me-2"></i>EventsGuide
+                    </h5>
+                    <p class="mb-4" data-translate-key="footerDesc">Your ultimate companion for discovering extraordinary local events and unforgettable experiences in your city.</p>
+                    <div class="social-links">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5 class="fw-bold mb-3" data-translate-key="quickLinks">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="events.html" class="text-light text-decoration-none" data-translate-key="browseEvents">Browse Events</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-light text-decoration-none" data-translate-key="aboutUs">About Us</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-light text-decoration-none" data-translate="contact">Contact</a></li>
+                        <li class="mb-2"><a href="#" class="text-light text-decoration-none" data-translate-key="submitEvent">Submit Event</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h5 class="fw-bold mb-3" data-translate-key="categories">Categories</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="events.html?category=music" class="text-light text-decoration-none" data-translate-key="music">Music</a></li>
+                        <li class="mb-2"><a href="events.html?category=culture" class="text-light text-decoration-none" data-translate-key="culture">Culture</a></li>
+                        <li class="mb-2"><a href="events.html?category=sports" class="text-light text-decoration-none" data-translate-key="sports">Sports</a></li>
+                        <li class="mb-2"><a href="events.html?category=food" class="text-light text-decoration-none" data-translate-key="food">Food</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5 class="fw-bold mb-3" data-translate-key="getInTouch">Get in Touch</h5>
+                    <p class="mb-2"><i class="fas fa-envelope me-2"></i>hello@eventsguide.com</p>
+                    <p class="mb-2"><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</p>
+                    <p class="mb-2"><i class="fas fa-map-marker-alt me-2"></i>123 Event Street, Downtown</p>
+                    <p class="mb-0"><i class="fas fa-clock me-2"></i>Mon-Fri: 9AM-6PM</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 EventsGuide. <span data-translate-key="footerCopyright">Crafted with ❤️ for amazing experiences.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
